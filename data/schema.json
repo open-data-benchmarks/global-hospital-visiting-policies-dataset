@@ -1,0 +1,62 @@
+{
+  "repo": "global-hospital-visiting-policies-dataset",
+  "release": "v2026.12",
+  "files": [
+    {
+      "file": "global_hospital_visiting_policies_dataset.parquet",
+      "rows": 7688,
+      "bytes": 414563,
+      "columns": [
+        {
+          "column": "hospital_id",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "hospital",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "country",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "website",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "source_url",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "unit",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "overnight",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "people_count",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "min_age",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "must_be_related",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "quote",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "status",
+          "type": "VARCHAR"
+        }
+      ],
+      "sample_rows": 1000
+    }
+  ]
+}
